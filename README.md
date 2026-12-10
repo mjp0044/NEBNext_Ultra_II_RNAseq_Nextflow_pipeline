@@ -39,14 +39,6 @@ flowchart LR
     ST --> FC[featureCounts<br>gene counts]
 ```
 
-1. FastQC on the raw reads
-2. MultiQC report of the raw reads (`multiqc_pre_trim`)
-3. BBDuk trimming
-4. FastQC on the trimmed reads
-5. MultiQC report of the trimmed reads, with the BBDuk trimming statistics (`multiqc_post_trim`)
-6. STAR mapping to the genome, with a MultiQC report of the mapping statistics (`multiqc_mapping`)
-7. featureCounts (reads per gene)
-
 ## What this pipeline is designed for
 
 - **Library prep:** NEBNext Ultra II Directional RNA Library Prep Kit (reverse-stranded reads).
