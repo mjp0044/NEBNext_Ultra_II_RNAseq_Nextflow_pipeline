@@ -7,9 +7,7 @@ sample in parallel, and writes MultiQC reports and a gene count table for each s
 
 It was written for the Burke Lab (Oregon State University) and runs on the CQLS HPC
 cluster, which uses SLURM and the `hqsub` job-submission wrapper. It was built and
-checked on 96 single-end 100-bp libraries from an ethanol evolution experiment, and the
-results match the lab's earlier script-based analysis exactly (trimming statistics, STAR
-mapping statistics, gene counts and featureCounts summaries).
+checked on 96 single-end 100-bp libraries from an ethanol evolution experiment.
 
 ## Contents
 
